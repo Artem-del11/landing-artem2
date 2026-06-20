@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IT-услуги для бизнеса и частных лиц: ремонт компьютеров, настройка сетей, разработка сайтов, IT-аутсорсинг.">
+    <meta name="robots" content="index, follow">
+    <title>TechSolutions — IT-услуги для бизнеса и частных лиц</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+
+    <!-- ===================== HEADER ===================== -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">
+                <span class="logo__icon">⚡</span>
+                <span class="logo__text">Tech<span class="logo__accent">Solutions</span></span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="#services" class="nav__link">Услуги</a></li>
+                    <li><a href="#advantages" class="nav__link">Преимущества</a></li>
+                    <li><a href="#pricing" class="nav__link">Цены</a></li>
+                    <li><a href="#reviews" class="nav__link">Отзывы</a></li>
+                    <li><a href="#portfolio" class="nav__link">Портфолио</a></li>
+                    <li><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__contacts">
+                <a href="tel:+79001234567" class="header__phone">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                    +7 (900) 123-45-67
+                </a>
+                <div class="header__socials">
+                    <a href="#" class="social-icon" title="Telegram" aria-label="Telegram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0h-.056zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                    </a>
+                    <a href="#" class="social-icon" title="WhatsApp" aria-label="WhatsApp">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    </a>
+                    <a href="#" class="social-icon" title="ВКонтакте" aria-label="ВКонтакте">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.391 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.575c0 .424-.135.678-1.253.678-1.846 0-3.896-1.118-5.335-3.202C4.624 10.857 4.03 8.57 4.03 8.096c0-.254.102-.491.593-.491h1.744c.44 0 .61.203.78.677.863 2.49 2.303 4.675 2.896 4.675.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.203.17-.407.44-.407h2.744c.373 0 .508.203.508.643v3.473c0 .372.17.508.271.508.22 0 .407-.136.813-.542 1.253-1.406 2.148-3.574 2.148-3.574.119-.254.322-.491.763-.491h1.744c.525 0 .644.27.525.643-.22 1.017-2.354 4.031-2.354 4.031-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.49-.085.744-.576.744z"/></svg>
+                    </a>
+                    <a href="mailto:info@techsolutions.ru" class="social-icon" title="Email" aria-label="Email">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <button class="burger" id="burger" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+        <div class="hero__bg">
+            <div class="hero__particles" id="particles"></div>
+        </div>
+        <div class="container hero__inner">
+            <div class="hero__content">
+                <div class="hero__badge">🔧 IT-услуги нового поколения</div>
+                <h1 class="hero__title">
+                    Решаем любые <span class="gradient-text">IT-задачи</span> для вашего бизнеса
+                </h1>
+                <p class="hero__subtitle">
+                    Ремонт, настройка, обслуживание компьютерной техники и разработка цифровых решений для частных лиц и организаций
+                </p>
+                <div class="hero__actions">
+                    <a href="#contacts" class="btn btn--primary btn--lg">
+                        Оставить заявку
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+                    <a href="#pricing" class="btn btn--outline btn--lg">Узнать цены</a>
+                </div>
+                <div class="hero__stats">
+                    <div class="hero__stat">
+                        <span class="hero__stat-value" data-count="500">0</span>+
+                        <span class="hero__stat-label">Клиентов</span>
+                    </div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-value" data-count="8">0</span>
+                        <span class="hero__stat-label">Лет опыта</span>
+                    </div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-value" data-count="98">0</span>%
+                        <span class="hero__stat-label">Довольных</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__visual">
+                <div class="hero__card hero__card--1">
+                    <div class="hero__card-icon">🖥️</div>
+                    <div class="hero__card-text">Диагностика</div>
+                    <div class="hero__card-status hero__card-status--green">Бесплатно</div>
+                </div>
+                <div class="hero__card hero__card--2">
+                    <div class="hero__card-icon">⚙️</div>
+                    <div class="hero__card-text">Настройка</div>
+                    <div class="hero__card-status hero__card-status--blue">от 500₽</div>
+                </div>
+                <div class="hero__card hero__card--3">
+                    <div class="hero__card-icon">🛡️</div>
+                    <div class="hero__card-text">Защита</div>
+                    <div class="hero__card-status hero__card-status--purple">Гарантия</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">Наши услуги</span>
+                <h2 class="section__title">Полный спектр <span class="gradient-text">IT-решений</span></h2>
+                <p class="section__subtitle">От ремонта ноутбука до комплексного IT-аутсорсинга для вашего бизнеса</p>
+            </div>
+
+            <!-- Service categories tabs -->
+            <div class="services__tabs">
+                <button class="services__tab active" data-tab="individual">👤 Для частных лиц</button>
+                <button class="services__tab" data-tab="business">🏢 Для бизнеса</button>
+                <button class="services__tab" data-tab="web">🌐 Веб и разработка</button>
+            </div>
+
+            <!-- Individual services -->
+            <div class="services__grid" id="tab-individual">
+                <div class="service-card">
+                    <div class="service-card__icon">🔧</div>
+                    <h3 class="service-card__title">Ремонт компьютеров</h3>
+                    <p class="service-card__desc">Диагностика и ремонт ПК, ноутбуков, моноблоков. Замена комплектующих, устранение неисправностей.</p>
+                    <span class="service-card__price">от 500 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">🦠</div>
+                    <h3 class="service-card__title">Удаление вирусов</h3>
+                    <p class="service-card__desc">Полная очистка системы от вредоносного ПО, установка надёжной антивирусной защиты.</p>
+                    <span class="service-card__price">от 1 000 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">💾</div>
+                    <h3 class="service-card__title">Восстановление данных</h3>
+                    <p class="service-card__desc">Восстановление удалённых файлов, данных с повреждённых носителей (HDD, SSD, флешки).</p>
+                    <span class="service-card__price">от 2 000 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">⚡</div>
+                    <h3 class="service-card__title">Сборка и апгрейд</h3>
+                    <p class="service-card__desc">Подбор комплектующих, сборка ПК под задачи, модернизация существующего оборудования.</p>
+                    <span class="service-card__price">от 1 500 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">🖨️</div>
+                    <h3 class="service-card__title">Настройка периферии</h3>
+                    <p class="service-card__desc">Установка и настройка принтеров, сканеров, МФУ, Wi-Fi роутеров и другой периферии.</p>
+                    <span class="service-card__price">от 500 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">📱</div>
+                    <h3 class="service-card__title">Помощь с гаджетами</h3>
+                    <p class="service-card__desc">Настройка смартфонов, планшетов, Smart TV. Перенос данных, синхронизация устройств.</p>
+                    <span class="service-card__price">от 500 ₽</span>
+                </div>
+            </div>
+
+            <!-- Business services -->
+            <div class="services__grid hidden" id="tab-business">
+                <div class="service-card">
+                    <div class="service-card__icon">🏗️</div>
+                    <h3 class="service-card__title">IT-аутсорсинг</h3>
+                    <p class="service-card__desc">Полное обслуживание IT-инфраструктуры компании. Абонентское обслуживание с фиксированной оплатой.</p>
+                    <span class="service-card__price">от 15 000 ₽/мес</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">🌐</div>
+                    <h3 class="service-card__title">Настройка сетей</h3>
+                    <p class="service-card__desc">Проектирование и настройка локальных сетей, VPN, Wi-Fi покрытия для офисов.</p>
+                    <span class="service-card__price">от 5 000 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">🖥️</div>
+                    <h3 class="service-card__title">Серверное администрирование</h3>
+                    <p class="service-card__desc">Установка, настройка и поддержка серверов. Active Directory, 1С, почтовые серверы.</p>
+                    <span class="service-card__price">от 8 000 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">📹</div>
+                    <h3 class="service-card__title">Видеонаблюдение</h3>
+                    <p class="service-card__desc">Проектирование, монтаж и настройка систем видеонаблюдения для офисов и складов.</p>
+                    <span class="service-card__price">от 10 000 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">☁️</div>
+                    <h3 class="service-card__title">Облачные решения</h3>
+                    <p class="service-card__desc">Миграция в облако, настройка Microsoft 365, Google Workspace, облачных хранилищ.</p>
+                    <span class="service-card__price">от 3 000 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">🔒</div>
+                    <h3 class="service-card__title">Информационная безопасность</h3>
+                    <p class="service-card__desc">Аудит безопасности, защита от утечек данных, настройка систем бэкапирования.</p>
+                    <span class="service-card__price">от 10 000 ₽</span>
+                </div>
+            </div>
+
+            <!-- Web services -->
+            <div class="services__grid hidden" id="tab-web">
+                <div class="service-card">
+                    <div class="service-card__icon">🎨</div>
+                    <h3 class="service-card__title">Разработка сайтов</h3>
+                    <p class="service-card__desc">Создание сайтов-визиток, лендингов, корпоративных сайтов и интернет-магазинов.</p>
+                    <span class="service-card__price">от 30 000 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">📈</div>
+                    <h3 class="service-card__title">SEO-продвижение</h3>
+                    <p class="service-card__desc">Комплексное SEO-продвижение: аудит, оптимизация, наращивание ссылочной массы.</p>
+                    <span class="service-card__price">от 15 000 ₽/мес</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">📣</div>
+                    <h3 class="service-card__title">Контекстная реклама</h3>
+                    <p class="service-card__desc">Настройка и ведение рекламных кампаний в Яндекс.Директ и Google Ads.</p>
+                    <span class="service-card__price">от 10 000 ₽/мес</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">🤖</div>
+                    <h3 class="service-card__title">Автоматизация</h3>
+                    <p class="service-card__desc">Разработка чат-ботов, CRM-интеграции, автоматизация бизнес-процессов.</p>
+                    <span class="service-card__price">от 20 000 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">🛒</div>
+                    <h3 class="service-card__title">Интернет-магазины</h3>
+                    <p class="service-card__desc">Полнофункциональные интернет-магазины на 1С-Битрикс, WordPress, самописных решениях.</p>
+                    <span class="service-card__price">от 80 000 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">📲</div>
+                    <h3 class="service-card__title">Мобильные приложения</h3>
+                    <p class="service-card__desc">Разработка кроссплатформенных мобильных приложений для iOS и Android.</p>
+                    <span class="service-card__price">от 150 000 ₽</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ADVANTAGES ===================== -->
+    <section class="advantages section" id="advantages">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">Почему мы</span>
+                <h2 class="section__title">Наши <span class="gradient-text">преимущества</span></h2>
+            </div>
+            <div class="advantages__grid">
+                <div class="advantage-card">
+                    <div class="advantage-card__number">01</div>
+                    <div class="advantage-card__icon">⚡</div>
+                    <h3 class="advantage-card__title">Быстрый выезд</h3>
+                    <p class="advantage-card__desc">Мастер приедет в течение 60 минут в любую точку города. Работаем без выходных.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__number">02</div>
+                    <div class="advantage-card__icon">🎯</div>
+                    <h3 class="advantage-card__title">Бесплатная диагностика</h3>
+                    <p class="advantage-card__desc">Диагностика оборудования абсолютно бесплатна. Вы платите только за ремонт.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__number">03</div>
+                    <div class="advantage-card__icon">🛡️</div>
+                    <h3 class="advantage-card__title">Гарантия до 12 месяцев</h3>
+                    <p class="advantage-card__desc">На все выполненные работы и установленные комплектующие предоставляем гарантию.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__number">04</div>
+                    <div class="advantage-card__icon">💰</div>
+                    <h3 class="advantage-card__title">Фиксированные цены</h3>
+                    <p class="advantage-card__desc">Никаких скрытых платежей. Цена озвучивается до начала работ и не меняется.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__number">05</div>
+                    <div class="advantage-card__icon">👨‍💻</div>
+                    <h3 class="advantage-card__title">Опытные специалисты</h3>
+                    <p class="advantage-card__desc">Все мастера имеют профильное образование и опыт работы от 5 лет.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__number">06</div>
+                    <div class="advantage-card__icon">📋</div>
+                    <h3 class="advantage-card__title">Договор и чек</h3>
+                    <p class="advantage-card__desc">Работаем официально. Заключаем договор, выдаём чек и акт выполненных работ.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PRICING ===================== -->
+    <section class="pricing section" id="pricing">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">Тарифы</span>
+                <h2 class="section__title">Прозрачные <span class="gradient-text">цены</span></h2>
+                <p class="section__subtitle">Выберите подходящий тариф или закажите индивидуальный расчёт</p>
+            </div>
+            <div class="pricing__grid">
+                <div class="pricing-card">
+                    <div class="pricing-card__header">
+                        <h3 class="pricing-card__name">Базовый</h3>
+                        <p class="pricing-card__desc">Для частных лиц</p>
+                    </div>
+                    <div class="pricing-card__price">
+                        <span class="pricing-card__amount">от 500</span>
+                        <span class="pricing-card__currency">₽</span>
+                    </div>
+                    <ul class="pricing-card__features">
+                        <li class="pricing-card__feature">✓ Диагностика бесплатно</li>
+                        <li class="pricing-card__feature">✓ Удаление вирусов</li>
+                        <li class="pricing-card__feature">✓ Переустановка Windows</li>
+                        <li class="pricing-card__feature">✓ Чистка от пыли</li>
+                        <li class="pricing-card__feature">✓ Установка ПО</li>
+                        <li class="pricing-card__feature pricing-card__feature--disabled">✗ Выезд на дом</li>
+                        <li class="pricing-card__feature pricing-card__feature--disabled">✗ Абонентское обслуживание</li>
+                    </ul>
+                    <a href="#contacts" class="btn btn--outline btn--block">Оставить заявку</a>
+                </div>
+
+                <div class="pricing-card pricing-card--popular">
+                    <div class="pricing-card__badge">Популярный</div>
+                    <div class="pricing-card__header">
+                        <h3 class="pricing-card__name">Стандарт</h3>
+                        <p class="pricing-card__desc">Для дома и малого бизнеса</p>
+                    </div>
+                    <div class="pricing-card__price">
+                        <span class="pricing-card__amount">от 2 000</span>
+                        <span class="pricing-card__currency">₽</span>
+                    </div>
+                    <ul class="pricing-card__features">
+                        <li class="pricing-card__feature">✓ Всё из тарифа «Базовый»</li>
+                        <li class="pricing-card__feature">✓ Выезд мастера на дом</li>
+                        <li class="pricing-card__feature">✓ Настройка сети и Wi-Fi</li>
+                        <li class="pricing-card__feature">✓ Восстановление данных</li>
+                        <li class="pricing-card__feature">✓ Гарантия 6 месяцев</li>
+                        <li class="pricing-card__feature">✓ Приоритетная поддержка</li>
+                        <li class="pricing-card__feature pricing-card__feature--disabled">✗ Абонентское обслуживание</li>
+                    </ul>
+                    <a href="#contacts" class="btn btn--primary btn--block">Оставить заявку</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-card__header">
+                        <h3 class="pricing-card__name">Бизнес</h3>
+                        <p class="pricing-card__desc">Для организаций</p>
+                    </div>
+                    <div class="pricing-card__price">
+                        <span class="pricing-card__amount">от 15 000</span>
+                        <span class="pricing-card__currency">₽/мес</span>
+                    </div>
+                    <ul class="pricing-card__features">
+                        <li class="pricing-card__feature">✓ Всё из тарифа «Стандарт»</li>
+                        <li class="pricing-card__feature">✓ Абонентское обслуживание</li>
+                        <li class="pricing-card__feature">✓ Администрирование серверов</li>
+                        <li class="pricing-card__feature">✓ Круглосуточная поддержка</li>
+                        <li class="pricing-card__feature">✓ Гарантия 12 месяцев</li>
+                        <li class="pricing-card__feature">✓ Выделенный менеджер</li>
+                        <li class="pricing-card__feature">✓ SLA до 99.9%</li>
+                    </ul>
+                    <a href="#contacts" class="btn btn--outline btn--block">Обсудить условия</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== REVIEWS ===================== -->
+    <section class="reviews section" id="reviews">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">Отзывы</span>
+                <h2 class="section__title">Что говорят наши <span class="gradient-text">клиенты</span></h2>
+            </div>
+            <div class="reviews__grid">
+                <div class="review-card">
+                    <div class="review-card__stars">★★★★★</div>
+                    <p class="review-card__text">«Обратились для настройки сети в офисе на 30 рабочих мест. Всё сделали за один день, работает стабильно уже 2 года. Рекомендуем!»</p>
+                    <div class="review-card__author">
+                        <div class="review-card__avatar">АК</div>
+                        <div>
+                            <div class="review-card__name">Алексей Козлов</div>
+                            <div class="review-card__role">Директор, ООО «Вектор»</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-card__stars">★★★★★</div>
+                    <p class="review-card__text">«Ноутбук не включался, думала всё — конец. Ребята восстановили все данные и починили за 2 часа. Цена оказалась даже ниже, чем озвучили.»</p>
+                    <div class="review-card__author">
+                        <div class="review-card__avatar">МС</div>
+                        <div>
+                            <div class="review-card__name">Мария Сидорова</div>
+                            <div class="review-card__role">Частный клиент</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-card__stars">★★★★★</div>
+                    <p class="review-card__text">«Заказали разработку корпоративного сайта. Результат превзошёл ожидания — современный дизайн, быстрая загрузка, удобная CMS. Сотрудничаем дальше!»</p>
+                    <div class="review-card__author">
+                        <div class="review-card__avatar">ИП</div>
+                        <div>
+                            <div class="review-card__name">Игорь Петров</div>
+                            <div class="review-card__role">ИП Петров</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-card__stars">★★★★★</div>
+                    <p class="review-card__text">«Перевели весь офис на абонентское обслуживание. Забыли про проблемы с компьютерами. Любой вопрос решается за считанные минуты удалённо.»</p>
+                    <div class="review-card__author">
+                        <div class="review-card__avatar">ЕВ</div>
+                        <div>
+                            <div class="review-card__name">Елена Васильева</div>
+                            <div class="review-card__role">Бухгалтер, ООО «Сигма»</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PORTFOLIO ===================== -->
+    <section class="portfolio section" id="portfolio">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">Портфолио</span>
+                <h2 class="section__title">Наши <span class="gradient-text">кейсы</span></h2>
+                <p class="section__subtitle">Реальные проекты, которыми мы гордимся</p>
+            </div>
+            <div class="portfolio__grid">
+                <div class="portfolio-card">
+                    <div class="portfolio-card__image" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        <div class="portfolio-card__overlay">
+                            <span class="portfolio-card__tag">Веб-разработка</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-card__body">
+                        <h3 class="portfolio-card__title">Интернет-магазин «ТехноМир»</h3>
+                        <p class="portfolio-card__desc">Разработка полнофункционального интернет-магазина электроники с каталогом на 5000+ товаров, интеграцией с 1С и онлайн-оплатой.</p>
+                        <div class="portfolio-card__stats">
+                            <span>📈 +340% продаж</span>
+                            <span>⏱️ 2 месяца</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-card__image" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                        <div class="portfolio-card__overlay">
+                            <span class="portfolio-card__tag">IT-инфраструктура</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-card__body">
+                        <h3 class="portfolio-card__title">Сеть клиник «Здоровье+»</h3>
+                        <p class="portfolio-card__desc">Построение IT-инфраструктуры для сети из 5 клиник: серверы, сеть, видеонаблюдение, защита персональных данных (ФЗ-152).</p>
+                        <div class="portfolio-card__stats">
+                            <span>🏥 5 филиалов</span>
+                            <span>⏱️ 3 месяца</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-card__image" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                        <div class="portfolio-card__overlay">
+                            <span class="portfolio-card__tag">Автоматизация</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-card__body">
+                        <h3 class="portfolio-card__title">Логистическая компания «Экспресс»</h3>
+                        <p class="portfolio-card__desc">Автоматизация складского учёта, внедрение CRM-системы, интеграция с транспортными API, разработка мобильного приложения для водителей.</p>
+                        <div class="portfolio-card__stats">
+                            <span>🚚 -60% ошибок</span>
+                            <span>⏱️ 4 месяца</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="cta section">
+        <div class="container">
+            <div class="cta__inner">
+                <div class="cta__content">
+                    <h2 class="cta__title">Готовы решить вашу IT-задачу?</h2>
+                    <p class="cta__text">Оставьте заявку, и мы свяжемся с вами в течение 15 минут. Консультация и диагностика — бесплатно!</p>
+                </div>
+                <a href="#contacts" class="btn btn--white btn--lg">
+                    Получить консультацию
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACTS ===================== -->
+    <section class="contacts section" id="contacts">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">Контакты</span>
+                <h2 class="section__title">Свяжитесь <span class="gradient-text">с нами</span></h2>
+            </div>
+            <div class="contacts__grid">
+                <div class="contacts__form-wrapper">
+                    <h3 class="contacts__form-title">Оставить заявку</h3>
+                    <p class="contacts__form-subtitle">Заполните форму, и мы перезвоним в течение 15 минут</p>
+                    <form class="form" id="contactForm" novalidate>
+                        <div class="form__group">
+                            <input type="text" class="form__input" id="name" name="name" placeholder="Ваше имя *" required>
+                            <span class="form__error">Введите ваше имя</span>
+                        </div>
+                        <div class="form__group">
+                            <input type="tel" class="form__input" id="phone" name="phone" placeholder="Телефон *" required>
+                            <span class="form__error">Введите корректный номер</span>
+                        </div>
+                        <div class="form__group">
+                            <input type="email" class="form__input" id="email" name="email" placeholder="Email">
+                        </div>
+                        <div class="form__group">
+                            <select class="form__input form__select" id="service" name="service">
+                                <option value="">Выберите услугу</option>
+                                <option value="repair">Ремонт компьютера</option>
+                                <option value="network">Настройка сети</option>
+                                <option value="website">Разработка сайта</option>
+                                <option value="outsource">IT-аутсорсинг</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        <div class="form__group">
+                            <textarea class="form__input form__textarea" id="message" name="message" placeholder="Опишите вашу задачу"></textarea>
+                        </div>
+                        <div class="form__group form__group--checkbox">
+                            <label class="form__checkbox">
+                                <input type="checkbox" id="privacy" name="privacy" required>
+                                <span class="form__checkmark"></span>
+                                Согласен на <a href="#">обработку персональных данных</a>
+                            </label>
+                            <span class="form__error">Необходимо ваше согласие</span>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--block btn--lg">
+                            Отправить заявку
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        </button>
+                    </form>
+                    <div class="form__success hidden" id="formSuccess">
+                        <div class="form__success-icon">✅</div>
+                        <h3>Заявка отправлена!</h3>
+                        <p>Мы свяжемся с вами в течение 15 минут</p>
+                    </div>
+                </div>
+                <div class="contacts__info">
+                    <div class="contacts__info-card">
+                        <div class="contacts__info-icon">📍</div>
+                        <div>
+                            <h4>Адрес</h4>
+                            <p>г. Москва, ул. Примерная, д. 42, офис 301</p>
+                        </div>
+                    </div>
+                    <div class="contacts__info-card">
+                        <div class="contacts__info-icon">📞</div>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p><a href="tel:+79001234567">+7 (900) 123-45-67</a></p>
+                            <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+                        </div>
+                    </div>
+                    <div class="contacts__info-card">
+                        <div class="contacts__info-icon">✉️</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:info@techsolutions.ru">info@techsolutions.ru</a></p>
+                        </div>
+                    </div>
+                    <div class="contacts__info-card">
+                        <div class="contacts__info-icon">🕐</div>
+                        <div>
+                            <h4>Режим работы</h4>
+                            <p>Пн–Пт: 9:00–20:00</p>
+                            <p>Сб–Вс: 10:00–18:00</p>
+                        </div>
+                    </div>
+                    <div class="contacts__socials">
+                        <a href="#" class="contacts__social" title="Telegram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0h-.056zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                        </a>
+                        <a href="#" class="contacts__social" title="WhatsApp">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                        <a href="#" class="contacts__social" title="ВКонтакте">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.391 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.575c0 .424-.135.678-1.253.678-1.846 0-3.896-1.118-5.335-3.202C4.624 10.857 4.03 8.57 4.03 8.096c0-.254.102-.491.593-.491h1.744c.44 0 .61.203.78.677.863 2.49 2.303 4.675 2.896 4.675.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.203.17-.407.44-.407h2.744c.373 0 .508.203.508.643v3.473c0 .372.17.508.271.508.22 0 .407-.136.813-.542 1.253-1.406 2.148-3.574 2.148-3.574.119-.254.322-.491.763-.491h1.744c.525 0 .644.27.525.643-.22 1.017-2.354 4.031-2.354 4.031-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.49-.085.744-.576.744z"/></svg>
+                        </a>
+                    </div>
+                    <!-- Map placeholder -->
+                    <div class="contacts__map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2245.3714!2d37.6173!3d55.7558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTXCsDQ1JzIwLjkiTiAzN8KwMzcnMDIuMyJF!5e0!3m2!1sru!2sru!4v1234567890" width="100%" height="250" style="border:0; border-radius: 16px;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <a href="#" class="logo">
+                        <span class="logo__icon">⚡</span>
+                        <span class="logo__text">Tech<span class="logo__accent">Solutions</span></span>
+                    </a>
+                    <p class="footer__desc">Профессиональные IT-услуги для бизнеса и частных лиц с 2016 года.</p>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Услуги</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">Ремонт компьютеров</a></li>
+                        <li><a href="#">IT-аутсорсинг</a></li>
+                        <li><a href="#">Разработка сайтов</a></li>
+                        <li><a href="#">Настройка сетей</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Компания</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Портфолио</a></li>
+                        <li><a href="#">Отзывы</a></li>
+                        <li><a href="#">Политика конфиденциальности</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Контакты</h4>
+                    <ul class="footer__links">
+                        <li><a href="tel:+79001234567">+7 (900) 123-45-67</a></li>
+                        <li><a href="mailto:info@techsolutions.ru">info@techsolutions.ru</a></li>
+                        <li>Пн–Пт: 9:00–20:00</li>
+                        <li>Сб–Вс: 10:00–18:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 TechSolutions. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== SCROLL TO TOP ===================== -->
+    <button class="scroll-top" id="scrollTop" aria-label="Наверх">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
